@@ -26,7 +26,7 @@
   <h3>ABOUT ME</h3>
 
   <p><strong>B.S. in Information Technology</strong> (100% of credits completed · degree conferral in progress)</p>
-  <p><strong>Ex-Android Developer Intern at Haveltec (Germany, Remote)</strong> — built the <strong>I LOCK IT</strong> Wear OS app from scratch with direct BLE & +730 automated tests</p>
+  <p><strong>Ex-Android Developer Intern at Haveltec (Germany, Hybrid)</strong> — built the <strong>I LOCK IT</strong> Wear OS app from scratch with direct BLE & +730 automated tests</p>
   <p><strong>2 native Android apps published on Google Play</strong> (<a href="https://github.com/BR444N/UnitWise">UnitWise</a> & <a href="https://github.com/BR444N/TrainLoop">TrainLoop</a>) built with Kotlin, Jetpack Compose & Clean Architecture</p>
   <p><strong>Quality & Automation:</strong> Unit, Robolectric & Compose UI testing, SonarQube static analysis, and GitHub Actions CI/CD</p>
 </div>
@@ -48,7 +48,7 @@
         </a>
         <br/><br/>
         <b>Android Developer Intern @ Haveltec</b><br/>
-        <sub>June 2026 — December 2026 | Brandenburg, Germany · Remote</sub><br/><br/>
+        <sub>June 2026 — December 2026 | Brandenburg, Germany · Hybrid</sub><br/><br/>
         Built the native <b>Wear OS</b> companion and standalone app for the I LOCK IT smart lock ecosystem from scratch. Implemented hybrid Wearable Data Layer + direct no-bond BLE architecture, Jetpack Glance mobile widgets, OEM-aware permission flows, and +730 automated tests (JVM, Robolectric, and physical watch UI tests).
       </td>
     </tr>
