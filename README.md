@@ -42,9 +42,9 @@
 <div align="center">
   <table border="0">
     <tr>
-      <td align="center" width="460">
+      <td align="center" width="800">
         <a href="https://brandon-martinez-dev.vercel.app/">
-          <img src="https://github.com/user-attachments/assets/e2c9032e-0102-4f68-ab12-ee8bae3637c3" width="400" alt="Haveltec I LOCK IT" />
+          <img src="https://github.com/user-attachments/assets/e2c9032e-0102-4f68-ab12-ee8bae3637c3" width="440" alt="Haveltec I LOCK IT" />
         </a>
         <br/><br/>
         <b>Android Developer Intern @ Haveltec</b><br/>
@@ -61,48 +61,29 @@
 
 <div align="center">
   <h3>🛠️ TECH STACK</h3>
-</div>
-
-<div align="center">
-  <h4>📱 Android & Wear OS</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Kotlin-%23FFE953.svg?style=for-the-badge&logo=kotlin&logoColor=black" alt="Kotlin"/>
-    <img src="https://img.shields.io/badge/Jetpack%20Compose-%23FFE953.svg?style=for-the-badge&logo=jetpack-compose&logoColor=black" alt="Jetpack Compose"/>
-    <img src="https://img.shields.io/badge/Wear_OS-%23FFE953.svg?style=for-the-badge&logo=wear-os&logoColor=black" alt="Wear OS"/>
-    <img src="https://img.shields.io/badge/BLE%20%26%20Data%20Layer-%23FFE953.svg?style=for-the-badge&logo=bluetooth&logoColor=black" alt="BLE & Data Layer"/>
-    <img src="https://img.shields.io/badge/Jetpack%20Glance-%23FFE953.svg?style=for-the-badge&logo=android&logoColor=black" alt="Jetpack Glance"/>
-    <img src="https://img.shields.io/badge/Firebase-%23FFE953.svg?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  </p>
-
-  <h4>🏗️ Architecture & Libraries</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Clean%20Architecture-%23FFE953.svg?style=for-the-badge" alt="Clean Architecture"/>
-    <img src="https://img.shields.io/badge/Screaming%20Architecture-%23FFE953.svg?style=for-the-badge" alt="Screaming Architecture"/>
-    <img src="https://img.shields.io/badge/MVVM-%23FFE953.svg?style=for-the-badge" alt="MVVM"/>
-    <img src="https://img.shields.io/badge/Hilt-%23FFE953.svg?style=for-the-badge&logo=android&logoColor=black" alt="Hilt"/>
-    <img src="https://img.shields.io/badge/Coroutines%20%26%20Flow-%23FFE953.svg?style=for-the-badge&logo=kotlin&logoColor=black" alt="Coroutines & Flow"/>
-    <img src="https://img.shields.io/badge/Room%20%26%20DataStore-%23FFE953.svg?style=for-the-badge&logo=android&logoColor=black" alt="Room & DataStore"/>
-    <img src="https://img.shields.io/badge/Retrofit-%23FFE953.svg?style=for-the-badge&logo=android&logoColor=black" alt="Retrofit"/>
-    <img src="https://img.shields.io/badge/ML%20Kit-%23FFE953.svg?style=for-the-badge&logo=google&logoColor=black" alt="ML Kit"/>
-  </p>
-
-  <h4>🧪 Testing & Quality</h4>
-  <p>
-    <img src="https://img.shields.io/badge/JUnit-%23FFE953.svg?style=for-the-badge&logo=kotlin&logoColor=black" alt="JUnit"/>
-    <img src="https://img.shields.io/badge/MockK-%23FFE953.svg?style=for-the-badge&logo=kotlin&logoColor=black" alt="MockK"/>
-    <img src="https://img.shields.io/badge/Robolectric-%23FFE953.svg?style=for-the-badge&logo=android&logoColor=black" alt="Robolectric"/>
-    <img src="https://img.shields.io/badge/Compose%20UI%20Test-%23FFE953.svg?style=for-the-badge&logo=android&logoColor=black" alt="Compose UI Test"/>
-    <img src="https://img.shields.io/badge/SonarQube-%23FFE953.svg?style=for-the-badge&logo=sonarqube&logoColor=black" alt="SonarQube"/>
-  </p>
-
-  <h4>⚙️ DevOps & Tools</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Git-%23FFE953.svg?style=for-the-badge&logo=git&logoColor=black" alt="Git"/>
-    <img src="https://img.shields.io/badge/GitHub%20Actions-%23FFE953.svg?style=for-the-badge&logo=github-actions&logoColor=black" alt="GitHub Actions"/>
-    <img src="https://img.shields.io/badge/Bash-%23FFE953.svg?style=for-the-badge&logo=gnu-bash&logoColor=black" alt="Bash"/>
-    <img src="https://img.shields.io/badge/Figma-%23FFE953.svg?style=for-the-badge&logo=figma&logoColor=black" alt="Figma"/>
-    <img src="https://img.shields.io/badge/Linux-%23FFE953.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  </p>
+  <br/>
+  <table>
+    <tr>
+      <th align="left" width="220">Area</th>
+      <th align="left" width="580">Technologies</th>
+    </tr>
+    <tr>
+      <td><b>Android & Wear OS</b></td>
+      <td>Kotlin, Jetpack Compose, Wear OS, Direct BLE & Data Layer, Jetpack Glance, Firebase</td>
+    </tr>
+    <tr>
+      <td><b>Architecture & Data</b></td>
+      <td>Clean Architecture, Screaming Architecture, MVVM, Hilt, Coroutines & Flow, Room, DataStore, Retrofit, ML Kit</td>
+    </tr>
+    <tr>
+      <td><b>Testing & Quality</b></td>
+      <td>JUnit, MockK, Robolectric, Compose UI Test, SonarQube</td>
+    </tr>
+    <tr>
+      <td><b>DevOps & Tooling</b></td>
+      <td>Git, GitHub Actions (CI/CD), Bash, Figma, Linux</td>
+    </tr>
+  </table>
 </div>
 
 <div align="center">
@@ -152,9 +133,9 @@
 <div align="center">
   <table border="0">
     <tr>
-      <td align="center" width="420">
+      <td align="center" width="800">
         <a href="https://svg-to-android.vercel.app/">
-          <img src="https://github.com/user-attachments/assets/a9331d82-6bf5-4108-94cc-e218f95a3dd2" width="380" alt="SvgToAndroidVector" />
+          <img src="https://github.com/user-attachments/assets/a9331d82-6bf5-4108-94cc-e218f95a3dd2" width="400" alt="SvgToAndroidVector" />
         </a>
         <br/><br/>
         <b>SVG to Android Vector Drawable</b><br/>
