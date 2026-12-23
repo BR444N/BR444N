@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Android & Wear OS Developer focused on native apps with Kotlin & Jetpack Compose.</strong><br/>
-  Building production-ready mobile and wearable experiences with Clean Architecture, direct BLE, and +730 automated tests. 📱⌚
+  I build production-ready mobile and wearable experiences with Clean Architecture, measurable performance, and product-driven UX. 📱⌚
 </p>
 
 <p align="center">
