@@ -1,4 +1,4 @@
-<h1 align="center">Hey, Brandon here! 👋</h1>
+<h1 align="center">Hey, Brandon here!</h1>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/034e3506-96b6-44d0-b908-b469f8cdd8e9" width="800" alt="Banner" />
@@ -6,15 +6,15 @@
 
 <p align="center">
   <strong>Android & Wear OS Developer focused on native apps with Kotlin & Jetpack Compose.</strong><br/>
-  I build production-ready mobile and wearable experiences with Clean Architecture, measurable performance, and product-driven UX. 📱⌚
+  I build production-ready mobile and wearable experiences with Clean Architecture, measurable performance, and product-driven UX.
 </p>
 
 <p align="center">
   <a href="https://brandon-martinez-dev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/My_Portfolio-%23FFE953.svg?style=for-the-badge&logo=rocket&logoColor=black" alt="My Portfolio"/>
+    <img src="https://img.shields.io/badge/My_Portfolio-%23FFFFFF.svg?style=for-the-badge&logo=rocket&logoColor=black" alt="My Portfolio"/>
   </a>
   <a href="https://play.google.com/store/apps/dev?id=8798475061097617019" target="_blank">
-    <img src="https://img.shields.io/badge/Google_Play-%23FFE953.svg?style=for-the-badge&logo=google-play&logoColor=black" alt="Google Play"/>
+    <img src="https://img.shields.io/badge/Google_Play-%23FFFFFF.svg?style=for-the-badge&logo=google-play&logoColor=black" alt="Google Play"/>
   </a>
 </p>
 
@@ -23,12 +23,12 @@
 </div>
 
 <div align="center">
-  <h3>👨‍💻 ABOUT ME</h3>
+  <h3>ABOUT ME</h3>
 
-  <p>🎓 <strong>B.S. in Information Technology</strong> (100% of credits completed · degree conferral in progress)</p>
-  <p>💼 <strong>Ex-Android Developer Intern at Haveltec (Germany)</strong> — built the <strong>I LOCK IT</strong> Wear OS app from scratch with direct BLE & +730 automated tests</p>
-  <p>📱 <strong>2 native Android apps published on Google Play</strong> (<a href="https://github.com/BR444N/UnitWise">UnitWise</a> & <a href="https://github.com/BR444N/TrainLoop">TrainLoop</a>) built with Kotlin, Jetpack Compose & Clean Architecture</p>
-  <p>⚡ <strong>Quality & Automation:</strong> Unit, Robolectric & Compose UI testing, SonarQube static analysis, and GitHub Actions CI/CD</p>
+  <p><strong>B.S. in Information Technology</strong> (100% of credits completed · degree conferral in progress)</p>
+  <p><strong>Ex-Android Developer Intern at Haveltec (Germany)</strong> — built the <strong>I LOCK IT</strong> Wear OS app from scratch with direct BLE & +730 automated tests</p>
+  <p><strong>2 native Android apps published on Google Play</strong> (<a href="https://github.com/BR444N/UnitWise">UnitWise</a> & <a href="https://github.com/BR444N/TrainLoop">TrainLoop</a>) built with Kotlin, Jetpack Compose & Clean Architecture</p>
+  <p><strong>Quality & Automation:</strong> Unit, Robolectric & Compose UI testing, SonarQube static analysis, and GitHub Actions CI/CD</p>
 </div>
 
 <div align="center">
@@ -36,7 +36,7 @@
 </div>
 
 <div align="center">
-  <h3>💼 PROFESSIONAL EXPERIENCE</h3>
+  <h3>PROFESSIONAL EXPERIENCE</h3>
 </div>
 
 <div align="center">
@@ -60,7 +60,7 @@
 </div>
 
 <div align="center">
-  <h3>🛠️ TECH STACK</h3>
+  <h3>TECH STACK</h3>
   <br/>
   <table>
     <tr>
@@ -91,7 +91,7 @@
 </div>
 
 <div align="center">
-  <h3>🌟 FEATURED PROJECTS</h3>
+  <h3>FEATURED PROJECTS</h3>
   <br/>
   <table border="0">
     <tr>
@@ -127,7 +127,7 @@
 </div>
 
 <div align="center">
-  <h3>🧰 DEVELOPER TOOLS</h3>
+  <h3>DEVELOPER TOOLS</h3>
 </div>
 
 <div align="center">
@@ -151,16 +151,16 @@
 </div>
 
 <div align="center">
-  <h3>🤝 LET'S CONNECT</h3>
+  <h3>LET'S CONNECT</h3>
   <p>
     <a href="https://www.linkedin.com/in/jose-brandon-mtz-rios">
-      <img src="https://img.shields.io/badge/LinkedIn-%23FFE953.svg?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
+      <img src="https://img.shields.io/badge/LinkedIn-%23FFFFFF.svg?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
     </a>
     <a href="mailto:josebrandonmartinezrios@duck.com">
-      <img src="https://img.shields.io/badge/Email-%23FFE953.svg?style=for-the-badge" alt="Email"/>
+      <img src="https://img.shields.io/badge/Email-%23FFFFFF.svg?style=for-the-badge" alt="Email"/>
     </a>
     <a href="https://github.com/BR444N">
-      <img src="https://img.shields.io/badge/GitHub-%23FFE953.svg?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+      <img src="https://img.shields.io/badge/GitHub-%23FFFFFF.svg?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
     </a>
   </p>
 </div>
