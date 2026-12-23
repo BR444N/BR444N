@@ -1,7 +1,7 @@
 <h1 align="center">Hey, Brandon here!</h1>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/034e3506-96b6-44d0-b908-b469f8cdd8e9" width="800" alt="Banner" />
+  <img src="https://github.com/user-attachments/assets/4b741c6e-6522-4b53-90cb-5357d1184aa6" width="800" alt="Banner" />
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
     <tr>
       <td align="center" width="800">
         <a href="https://brandon-martinez-dev.vercel.app/">
-          <img src="https://github.com/user-attachments/assets/e2c9032e-0102-4f68-ab12-ee8bae3637c3" width="440" alt="Haveltec I LOCK IT" />
+          <img src="https://github.com/user-attachments/assets/8cb83497-a593-43a2-8f0e-b65afb971e54" width="440" alt="Haveltec I LOCK IT" />
         </a>
         <br/><br/>
         <b>Android Developer Intern @ Haveltec</b><br/>
@@ -97,14 +97,14 @@
     <tr>
       <td align="center">
         <a href="https://github.com/BR444N/UnitWise">
-          <img src="https://github.com/user-attachments/assets/3963cd54-ad75-4ff4-b880-0dbc34dfc7d1" width="390" alt="UnitWise Card" />
+          <img src="https://github.com/user-attachments/assets/791bb675-635f-47dd-aca5-622c4bfed5fd" width="390" alt="UnitWise Card" />
         </a>
         <br/>
         <sub>Published on Google Play · Kotlin, Jetpack Compose, ML Kit, Supabase</sub>
       </td>
       <td align="center">
         <a href="https://github.com/BR444N/TrainLoop">
-          <img src="https://github.com/user-attachments/assets/7dbff7a5-2706-4902-ae11-c2c7d4e10e23" width="390" alt="TrainLoop Card" />
+          <img src="https://github.com/user-attachments/assets/cf443b5b-cb32-4c45-9ec0-459521538c32" width="390" alt="TrainLoop Card" />
         </a>
         <br/>
         <sub>Published on Google Play · Mobile + Wear OS · Kotlin, Jetpack Compose, Firebase</sub>
@@ -113,7 +113,7 @@
     <tr>
       <td align="center" colspan="2">
         <a href="https://brandon-martinez-dev.vercel.app/">
-          <img src="https://github.com/user-attachments/assets/7d784a09-c936-4265-9b45-96cc28df21b6" width="800" alt="Full Portfolio" />
+          <img src="https://github.com/user-attachments/assets/7a780005-77ee-4b55-8a04-bbfe5f51da40" width="800" alt="Full Portfolio" />
         </a>
         <br/>
         <sub>View Full Portfolio & Case Studies</sub>
@@ -135,7 +135,7 @@
     <tr>
       <td align="center" width="800">
         <a href="https://svg-to-android.vercel.app/">
-          <img src="https://github.com/user-attachments/assets/a9331d82-6bf5-4108-94cc-e218f95a3dd2" width="400" alt="SvgToAndroidVector" />
+          <img src="https://github.com/user-attachments/assets/b78a5107-6fcf-410c-a936-1f3489a01aa7" width="400" alt="SvgToAndroidVector" />
         </a>
         <br/><br/>
         <b>SVG to Android Vector Drawable</b><br/>
