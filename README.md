@@ -172,7 +172,7 @@
 <div align="center">
   <h3>🤝 LET'S CONNECT</h3>
   <p>
-    <a href="https://www.linkedin.com/in/jose-brandon-martinez-rios-it7">
+    <a href="https://www.linkedin.com/in/jose-brandon-mtz-rios">
       <img src="https://img.shields.io/badge/LinkedIn-%23FFE953.svg?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
     </a>
     <a href="mailto:josebrandonmartinezrios@duck.com">
